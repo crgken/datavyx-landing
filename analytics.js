@@ -9,6 +9,7 @@
 
   let consent = null;
   let loaded = false;
+  let returnFocus = document.getElementById(banner.dataset.initialReturnFocus) || preferences;
   try { consent = localStorage.getItem(preferenceKey); } catch { /* Ask on each visit if storage is unavailable. */ }
 
   const start = () => {
@@ -33,7 +34,7 @@
     consent = value;
     try { localStorage.setItem(preferenceKey, value); } catch { /* The choice still applies to this page. */ }
     banner.hidden = true;
-    preferences.focus();
+    returnFocus.focus({ preventScroll: true });
     if (value === 'granted') {
       start();
     } else if (loaded) {
@@ -51,6 +52,7 @@
 
   preferences.hidden = false;
   preferences.addEventListener('click', () => {
+    returnFocus = preferences;
     banner.hidden = false;
     allow.focus();
   });
