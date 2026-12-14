@@ -27,21 +27,23 @@
       });
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Datavyx is your personal knowledge base, built for AI agents. Keep original notes and structured facts together for precise queries, totals, and source checks." />
+    <meta name="description" content="Save the way you work in Datavyx. Ask ChatGPT to reuse your meeting formats, writing preferences and project details in new conversations." />
     <meta name="theme-color" content="#071421" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2379e4d0'/%3E%3Cpath d='M16 3 29 27h-6.1l-2.4-4.8H11.5L9.1 27H3L16 3Zm0 9.1-2.5 5.2h5L16 12.1Z' fill='%23071421'/%3E%3C/svg%3E" />
     <link rel="canonical" href="https://www.datavyx.com/" />
-    <meta property="og:title" content="Datavyx | Your personal knowledge base, built for AI agents" />
-    <meta property="og:description" content="Keep original notes and structured facts in your own knowledge base. Let authorized AI assistants query and use them." />
+    <meta property="og:title" content="Datavyx | Make AI work your way" />
+    <meta property="og:description" content="Save the way you work in Datavyx. Ask ChatGPT to reuse your meeting formats, writing preferences and project details in new conversations." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary" />
     <meta property="og:url" content="https://www.datavyx.com/" />
-    <title>Datavyx | Your personal knowledge base, built for AI agents</title>
+    <title>Datavyx | Make AI work your way</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="homepage.css?v=20261130-hero-consent" />
-    <script src="script.js" defer></script>
-    <script src="analytics.js?v=20261130-sections" defer></script>
+    <link rel="stylesheet" href="homepage.css?v=20261213-start" />
+    <script src="script.js?v=20261213-start" defer></script>
+    <script src="analytics.js?v=20261213-start" defer></script>
   </head>
   <body class="homepage">
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -50,21 +52,62 @@
         <a class="brand" href="#top" aria-label="Datavyx home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 29 27h-6.1l-2.4-4.8H11.5L9.1 27H3L16 3Zm0 9.1-2.5 5.2h5L16 12.1Z" /></svg></span><span>Datavyx</span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Toggle navigation</span><span></span><span></span></button>
         <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
-          <a href="#how-it-works">Use cases</a>
-          <a href="#capabilities">Examples</a>
+          <a href="#capabilities">Use cases</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#memory">Memory</a>
           <a href="#pricing">Pricing</a>
           <a href="#questions">FAQ</a>
-          <a class="nav-cta" href="#connect">Connect Datavyx <span aria-hidden="true">↘</span></a>
+          <a class="nav-cta" href="#connect">Get Started Free <span aria-hidden="true">↘</span></a>
         </nav>
       </div>
     </header>
 
     <main id="main-content">
       <section id="top" class="home-hero" aria-labelledby="hero-title">
+        <div class="hero-art">
+          <div class="orbit left" aria-hidden="true">
+            <svg class="threads" viewBox="0 0 400 500" preserveAspectRatio="none">
+              <path d="M-10 55 C160 34 195 210 406 235"/>
+              <path d="M-10 101 C160 84 195 218 406 238"/>
+              <path d="M-10 147 C160 134 195 226 406 241"/>
+              <path d="M-10 193 C160 184 195 234 406 244"/>
+              <path d="M-10 239 C160 234 195 242 406 247"/>
+              <path d="M-10 285 C160 284 195 250 406 250"/>
+              <path d="M-10 331 C160 334 195 258 406 253"/>
+              <path d="M-10 377 C160 384 195 266 406 256"/>
+              <path d="M-10 423 C160 434 195 274 406 259"/>
+              <circle cx="85" cy="102" r="3"/><circle cx="267" cy="221" r="3"/><circle cx="149" cy="368" r="2.5"/>
+            </svg>
+            <span class="orb orb-1 notes"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 2v4m6-4v4M9 10h6m-6 4h6m-6 4h3"/></svg></span>
+            <span class="orb orb-2 pie"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M10 3a9 9 0 1 0 11 11H10ZM14 2v8h8a9 9 0 0 0-8-8Z"/></svg></span>
+            <span class="orb orb-3 write"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="m4 16 13-13a2 2 0 0 1 3 0l1 1c.8.8.8 2.2 0 3L8 20l-6 2 2-6Zm10-10 4 4M4 16l4 4"/></svg></span>
+          </div>
+          <div class="orbit right" aria-hidden="true">
+            <svg class="threads" viewBox="0 0 400 500" preserveAspectRatio="none">
+              <path d="M-10 55 C160 34 195 210 406 235"/>
+              <path d="M-10 101 C160 84 195 218 406 238"/>
+              <path d="M-10 147 C160 134 195 226 406 241"/>
+              <path d="M-10 193 C160 184 195 234 406 244"/>
+              <path d="M-10 239 C160 234 195 242 406 247"/>
+              <path d="M-10 285 C160 284 195 250 406 250"/>
+              <path d="M-10 331 C160 334 195 258 406 253"/>
+              <path d="M-10 377 C160 384 195 266 406 256"/>
+              <path d="M-10 423 C160 434 195 274 406 259"/>
+              <circle cx="85" cy="102" r="3"/><circle cx="267" cy="221" r="3"/><circle cx="149" cy="368" r="2.5"/>
+            </svg>
+            <span class="orb orb-1 travel"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="m3 13 17-10c1-.5 2 0 1.5 1L13 21l-2-7-8-1Zm8 1 9-10"/></svg></span>
+            <span class="orb orb-2 search"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 11l2-2 2 2 2-3"/></svg></span>
+            <span class="orb orb-3 reports"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16M8 16v-5m5 5V5m5 11V8"/></svg></span>
+          </div>
+        </div>
         <div class="container home-hero-inner">
-          <h1 id="hero-title">Your personal knowledge base, <em>built for AI agents.</em></h1>
-          <p class="home-hero-intro">Save what matters, keep the original source, and give your AI assistant facts it can query and use.</p>
-          <a id="intro-connect" class="button button-primary home-primary" href="#connect">Connect Datavyx <span aria-hidden="true">↓</span></a>
+          <h1 id="hero-title">Make AI work <em>your way.</em></h1>
+          <p class="home-hero-intro">Give ChatGPT the tools, knowledge, and preferences you use every day. Bring them into any new conversation.</p>
+          <div class="intro-actions">
+            <a id="intro-connect" class="button button-primary" href="#connect">Get Started Free <svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a>
+            <a class="button demo-link" href="#examples"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M7 4v16l13-8Z"/></svg> See How It Works</a>
+          </div>
+          <p class="access-note">Datavyx is free. <a href="#connect">Check ChatGPT requirements</a></p>
         </div>
       </section>
 
@@ -77,143 +120,245 @@
       <div class="analytics-actions"><button id="analytics-decline" type="button">Decline</button><button id="analytics-allow" type="button">Allow analytics</button></div>
     </section>
 
-      <section id="how-it-works" class="home-section home-scenarios" aria-labelledby="scenarios-title">
+      <section id="capabilities" class="home-section library" aria-labelledby="library-title">
         <div class="container">
           <div class="home-heading">
-            <h2 id="scenarios-title">A knowledge base for work and life.</h2>
-            <p>Keep project decisions, expenses, plans, and notes in your own workspace. Here’s what you could ask about the records you’ve saved.</p>
+            <span class="kicker">Explore use cases</span>
+            <h2 id="library-title">What can Datavyx help you do?</h2>
+            <p>Choose a task to see an example. Copy the instructions, make them your own, then send them in a ChatGPT conversation with Datavyx connected.</p>
           </div>
-          <div class="scenario-grid">
-            <article class="scenario-card">
-              <h3>Project decisions</h3>
-              <p class="scenario-question">“Which item did we price separately for Dave’s redesign?”</p>
-              <div class="scenario-result">
-                <span class="scenario-label">Original AI reply</span>
-                <blockquote>“For Dave’s redesign, price custom icons at $3,500, <mark>separate from the base quote.</mark>”</blockquote>
-                <p class="scenario-source">Source · Saved pricing note</p>
+          <div class="skill-grid">
+            <details class="skill notes">
+              <summary>
+                <span class="skill-header"><span class="skill-icon"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 2v4m6-4v4M9 10h6m-6 4h6m-6 4h3"/></svg></span><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></span>
+                <strong>Meeting Notes</strong><span>Turn a rough transcript into decisions and next steps.</span>
+              </summary>
+              <div class="skill-detail">
+                <blockquote><b>Example input</b> We picked May 6 for the launch. Sam will send the copy by Friday.</blockquote>
+                <blockquote><b>Sample result</b> Launch date · May 6. Next step · Sam sends the copy by Friday.</blockquote>
+                <p class="prompt-label"><b>Save your preferences</b></p>
+                <p class="prompt-text">Save my Meeting Notes format in Datavyx. List decisions first, then each task with its owner and deadline. Flag any missing details.</p>
+                <div class="task-actions">
+                  <button type="button" class="copy-prompt" hidden>Copy instructions</button>
+                  <a href="#connect">Connect ChatGPT <span aria-hidden="true">↘</span></a>
+                </div>
+                <p class="prompt-status" role="status"></p>
               </div>
-            </article>
-            <article class="scenario-card">
-              <h3>Personal expenses</h3>
-              <p class="scenario-question">“How much did I spend on development equipment this month?”</p>
-              <div class="scenario-result">
-                <span class="scenario-label">Total for 2 purchases</span>
-                <strong class="scenario-value">CNY 6,200</strong>
-                <dl class="scenario-items">
-                  <div><dt>Computer</dt><dd>CNY 5,000</dd></div>
-                  <div><dt>Monitor</dt><dd>CNY 1,200</dd></div>
-                </dl>
+            </details>
+            <details class="skill reports">
+              <summary>
+                <span class="skill-header"><span class="skill-icon"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16M8 16v-5m5 5V5m5 11V8"/></svg></span><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></span>
+                <strong>Weekly Reports</strong><span>Separate what shipped from what’s still on your list.</span>
+              </summary>
+              <div class="skill-detail">
+                <blockquote><b>Example input</b> We shipped the dashboard. The guide needs approval before we send it on Monday.</blockquote>
+                <blockquote><b>Sample result</b> Done · Dashboard shipped. Blocked · Guide approval. Next · Send the guide on Monday.</blockquote>
+                <p class="prompt-label"><b>Save your preferences</b></p>
+                <p class="prompt-text">Save my Weekly Reports format in Datavyx. Group updates under Done, Blocked and Next. Include a due date only if I give one.</p>
+                <div class="task-actions">
+                  <button type="button" class="copy-prompt" hidden>Copy instructions</button>
+                  <a href="#connect">Connect ChatGPT <span aria-hidden="true">↘</span></a>
+                </div>
+                <p class="prompt-status" role="status"></p>
               </div>
-            </article>
-            <article class="scenario-card">
-              <h3>Travel changes</h3>
-              <p class="scenario-question">“What time is my Friday train now?”</p>
-              <div class="scenario-result">
-                <span class="scenario-label">Friday train · Departure</span>
-                <p class="scenario-change"><del><time datetime="14:10">14:10</time></del><span aria-label="changed to">→</span><strong class="scenario-value"><time datetime="15:40">15:40</time></strong></p>
-                <p class="scenario-source">The previous departure time stays in the record history.</p>
+            </details>
+            <details class="skill write">
+              <summary>
+                <span class="skill-header"><span class="skill-icon"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="m4 16 13-13a2 2 0 0 1 3 0l1 1c.8.8.8 2.2 0 3L8 20l-6 2 2-6Zm10-10 4 4M4 16l4 4"/></svg></span><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></span>
+                <strong>Content Writing</strong><span>Keep the voice you like across drafts and channels.</span>
+              </summary>
+              <div class="skill-detail">
+                <blockquote><b>Example input</b> Announce our Friday workshop for new clients.</blockquote>
+                <blockquote><b>Sample result</b> Bring your questions to Friday’s workshop. We’ll work through them together.</blockquote>
+                <p class="prompt-label"><b>Save your preferences</b></p>
+                <p class="prompt-text">Save my Content Writing preferences in Datavyx. Use a warm, direct tone. Keep event announcements under 15 words.</p>
+                <div class="task-actions">
+                  <button type="button" class="copy-prompt" hidden>Copy instructions</button>
+                  <a href="#connect">Connect ChatGPT <span aria-hidden="true">↘</span></a>
+                </div>
+                <p class="prompt-status" role="status"></p>
               </div>
-            </article>
-            <article class="scenario-card">
-              <h3>Learning notes</h3>
-              <p class="scenario-question">“What was that debugging method I saved? Show me the note.”</p>
-              <div class="scenario-result">
-                <span class="scenario-label">Original note</span>
-                <blockquote>“Reproduce the issue with the smallest input you can, then change one variable at a time.”</blockquote>
-                <p class="scenario-source">Source · Debugging notes</p>
+            </details>
+            <details class="skill search">
+              <summary>
+                <span class="skill-header"><span class="skill-icon"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 11l2-2 2 2 2-3"/></svg></span><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></span>
+                <strong>Market Research</strong><span>Compare customer feedback and surface recurring needs.</span>
+              </summary>
+              <div class="skill-detail">
+                <blockquote><b>Example input</b> Two people asked for exports. One asked for sharing. What should we explore?</blockquote>
+                <blockquote><b>Sample result</b> Exports · 2 mentions. Sharing · 1 mention. Ask those two customers where their files need to go.</blockquote>
+                <p class="prompt-label"><b>Save your preferences</b></p>
+                <p class="prompt-text">Save my Market Research preferences in Datavyx. Group feedback by theme, count mentions and suggest a follow-up question for the top theme.</p>
+                <div class="task-actions">
+                  <button type="button" class="copy-prompt" hidden>Copy instructions</button>
+                  <a href="#connect">Connect ChatGPT <span aria-hidden="true">↘</span></a>
+                </div>
+                <p class="prompt-status" role="status"></p>
               </div>
-            </article>
+            </details>
+            <details class="skill pie">
+              <summary>
+                <span class="skill-header"><span class="skill-icon"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M10 3a9 9 0 1 0 11 11H10ZM14 2v8h8a9 9 0 0 0-8-8Z"/></svg></span><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></span>
+                <strong>Business Analysis</strong><span>Compare options using the criteria you care about.</span>
+              </summary>
+              <div class="skill-detail">
+                <blockquote><b>Example input</b> Plan A costs $40 per seat. Plan B is $150 flat. We have four people.</blockquote>
+                <blockquote><b>Sample result</b> For four people, A costs $160 and B costs $150. B saves $10 for the same period.</blockquote>
+                <p class="prompt-label"><b>Save your preferences</b></p>
+                <p class="prompt-text">Save my Business Analysis format in Datavyx. Compare total costs for the same period and team size. Show the difference and flag missing assumptions.</p>
+                <div class="task-actions">
+                  <button type="button" class="copy-prompt" hidden>Copy instructions</button>
+                  <a href="#connect">Connect ChatGPT <span aria-hidden="true">↘</span></a>
+                </div>
+                <p class="prompt-status" role="status"></p>
+              </div>
+            </details>
+            <details class="skill travel">
+              <summary>
+                <span class="skill-header"><span class="skill-icon"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="m3 13 17-10c1-.5 2 0 1.5 1L13 21l-2-7-8-1Zm8 1 9-10"/></svg></span><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></span>
+                <strong>Travel Planning</strong><span>Build an itinerary around your pace and preferences.</span>
+              </summary>
+              <div class="skill-detail">
+                <blockquote><b>Example input</b> I have a day in Kyoto. What would you suggest?</blockquote>
+                <blockquote><b>Sample result</b> Start with a late breakfast in Arashiyama. Visit a garden, then stroll beside the river.</blockquote>
+                <p class="prompt-label"><b>Save your preferences</b></p>
+                <p class="prompt-text">Save my Travel Planning preferences in Datavyx. Start late, include a garden and leave time for a walk between stops.</p>
+                <div class="task-actions">
+                  <button type="button" class="copy-prompt" hidden>Copy instructions</button>
+                  <a href="#connect">Connect ChatGPT <span aria-hidden="true">↘</span></a>
+                </div>
+                <p class="prompt-status" role="status"></p>
+              </div>
+            </details>
           </div>
         </div>
       </section>
 
-      <section id="capabilities" class="home-section home-examples" aria-labelledby="examples-title">
+      <section id="how-it-works" class="home-section path-section" aria-labelledby="path-title">
         <div class="container">
           <div class="home-heading">
-            <h2 id="examples-title">Put the same record to work.</h2>
-            <p>Four things you can ask your AI assistant to do with the example purchase.</p>
+            <span class="kicker">How it works</span>
+            <h2 id="path-title">Build your personal AI assistant.</h2>
           </div>
-          <div class="example-grid">
-            <article class="example-card">
-              <h3>Save</h3>
-              <blockquote>“Save this computer purchase to Datavyx.”</blockquote>
-              <p>Keep the note and the purchase fields together.</p>
-            </article>
-            <article class="example-card">
-              <h3>Find</h3>
-              <blockquote>“Find the computer I bought for development. Show my original note.”</blockquote>
-              <p>Get the matching purchase and the original wording.</p>
-            </article>
-            <article class="example-card">
-              <h3>Total</h3>
-              <blockquote>“What did I spend on equipment for development this month?”</blockquote>
-              <p><strong>CNY 5,000</strong> across one matching purchase in this example.</p>
-            </article>
-            <article class="example-card">
-              <h3>Correct</h3>
-              <blockquote>“Correct that computer purchase to CNY 4,800.”</blockquote>
-              <p>The current amount is CNY 4,800. CNY 5,000 remains in the history.</p>
-            </article>
+          <ol class="path">
+            <li><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5"/></svg><h3>Discover</h3><p>Pick a task you do often, like turning a meeting transcript into action items.</p></li>
+            <li><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M3 7h4m6 0h8M3 17h9m6 0h3"/><circle cx="10" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg><h3>Personalize</h3><p>Tell ChatGPT what matters to you. Ask it to save your instructions in Datavyx under a name you’ll remember.</p></li>
+            <li><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M10 4Q10 13 1 13q9 0 9 9 0-9 9-9-9 0-9-9Zm9-3v6m-3-3h6"/></svg><h3>Reuse</h3><p>In a new chat, select Datavyx and ask ChatGPT to use your saved instructions by name with fresh material.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="examples" class="home-section demo" aria-labelledby="demo-heading">
+        <div class="container split">
+          <div class="home-heading">
+            <span class="kicker">Meeting Notes · Interactive example</span>
+            <h2 id="demo-heading">Set the rules once. Use them next time.</h2>
+            <p>Follow a meeting from the first instruction to a fresh chat. This example uses fictional notes and saves nothing.</p>
+            <div class="steps" role="group" aria-label="Example steps" hidden>
+              <button aria-controls="pick" aria-pressed="true"><span>1</span> Choose a task</button>
+              <button aria-controls="personalize" aria-pressed="false"><span>2</span> Save your preferences</button>
+              <button aria-controls="reuse" aria-pressed="false"><span>3</span> Use it in a new chat</button>
+            </div>
           </div>
+          <div class="demo-window">
+            <div class="demo-bar"><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 2v4m6-4v4M9 10h6m-6 4h6m-6 4h3"/></svg> Meeting Notes <span>Example</span></div>
+            <div class="transcript" aria-live="polite" aria-atomic="true">
+              <div id="pick">
+                <h3>First chat</h3>
+                <p class="ask">I write meeting notes every week. Can we use the same format each time?</p>
+                <div class="reply"><strong>What should the notes include?</strong><p>Tell me what to put first and how to handle missing details.</p></div>
+              </div>
+              <div id="personalize">
+                <h3>First chat · Your preferences</h3>
+                <p class="ask">Save my Meeting Notes format in Datavyx. List decisions first, then each task with its owner and deadline. Flag any missing details.</p>
+                <div class="reply"><strong>Saved in Datavyx as Meeting Notes.</strong><p>I’ll put decisions first and flag missing owners or deadlines.</p></div>
+              </div>
+              <div id="reuse">
+                <h3>New chat · Datavyx connected</h3>
+                <p class="ask">Use my Meeting Notes format from Datavyx. We chose May 6 for launch. Sam will send the copy by Friday. Jo will update the site.</p>
+                <div class="reply"><strong>Decisions</strong><p>Launch on May 6.</p><strong>Action items</strong>
+                  <ul><li>Send the copy · Sam · Friday</li><li>Update the site · Jo · <mark>Deadline needed</mark></li></ul>
+                </div>
+              </div>
+            </div>
+            <button class="next-step" hidden><span>Next step</span> <svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></button>
+          </div>
+        </div>
+      </section>
+
+      <section id="memory" class="home-section memory" aria-labelledby="memory-title">
+        <div class="container split">
+          <div class="home-heading">
+            <span class="kicker">Personal memory</span>
+            <h2 id="memory-title">Pick up where you left off.</h2>
+            <p>Save the exact words behind a decision. In a new chat, ask for the details, check the source or calculate a total.</p>
+            <p>Corrections preserve earlier values. You can restore a deleted record with the right permissions.</p>
+            <a href="#connect" class="action-link">Connect ChatGPT <svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a>
+          </div>
+          <figure class="memory-record">
+            <figcaption><svg aria-hidden="true" class="line-icon" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5"/></svg> Project memory <span>Example</span></figcaption>
+            <blockquote>“What did we quote for custom icons?”</blockquote>
+            <p><strong>$3,500</strong> separate from the base quote</p>
+            <details><summary>View saved source</summary><p>“For Dave’s redesign, price custom icons at $3,500, separate from the base quote.”</p></details>
+          </figure>
         </div>
       </section>
 
       <section id="connect" class="home-section home-connect" aria-labelledby="connect-title">
+        <div class="container">
+          <div class="home-heading">
+            <span class="kicker">Get started</span>
+            <h2 id="connect-title">Connect ChatGPT to Datavyx.</h2>
+            <p>Use ChatGPT on the web with a workspace that allows Datavyx to read and save your notes. Already connected? <a href="#first-chat">Start a chat</a>.</p>
+          </div>
+        </div>
         <div class="container connect-layout">
-          <div class="section-heading connection-copy">
-            <h2 id="connect-title">Connect Datavyx</h2>
-            <p class="connection-requirements">Our shared public plugin is being prepared. For current connection help, <a href="support.html">contact support</a>.</p>
-            <p class="connection-requirements">ChatGPT on the web · <a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt">Check plan and write access</a></p>
+          <div class="connection-copy">
+            <span class="kicker">Step 1</span>
+            <h3>Find or add Datavyx</h3>
+            <p>Look for Datavyx in your workspace’s plugins. If it’s already there, select it and connect.</p>
+            <p>To add it yourself, open <strong>Plugins</strong>, choose <strong>+</strong> and select <strong>Add custom MCP server</strong>. Name it Datavyx, paste this address and choose OAuth. Review the warning before selecting <strong>Create as a plugin</strong>.</p>
             <label class="endpoint-label" for="mcp-url">MCP server URL</label>
             <div class="endpoint-control"><input id="mcp-url" type="url" value="https://kb.datavyx.com/mcp" readonly spellcheck="false" /><button id="copy-mcp" class="button button-primary" type="button" hidden>Copy URL</button></div>
             <p id="copy-status" class="copy-status" role="status" aria-live="polite">Select the address to copy it manually.</p>
+            <a class="button button-primary" href="https://chatgpt.com/plugins" target="_blank" rel="noopener noreferrer">Open ChatGPT Plugins <span aria-hidden="true">↗</span></a>
+            <p class="connection-requirements"><a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt" target="_blank" rel="noopener noreferrer">Check plan and workspace permissions</a></p>
           </div>
-          <div class="setup-embed">
-            <iframe class="setup-frame" src="connect-walkthrough.html" title="Four-step Datavyx connection demo" loading="lazy" sandbox="allow-scripts"></iframe>
+          <div class="start-chat">
+            <span class="kicker">Step 2</span>
+            <h3>Sign up or log in</h3>
+            <p>On the Datavyx sign-in page, choose <strong>Sign up</strong> to create an account or log in with your existing account. Review the permissions and authorize the connection.</p>
+            <div id="first-chat">
+              <span class="kicker">Step 3</span>
+              <h3>Save your first preference</h3>
+              <p>Select Datavyx in ChatGPT and send a message like this.</p>
+              <blockquote>“Save my Weekly Reports format in Datavyx. Use three sections called Done, Blocked and Next.”</blockquote>
+              <a class="button button-primary" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open ChatGPT <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
+        </div>
+        <div class="container">
+          <details class="walkthrough"><summary>View the ChatGPT connection walkthrough</summary>
+            <div class="setup-embed">
+              <iframe class="setup-frame" src="connect-walkthrough.html" title="Four-step Datavyx connection demo" loading="lazy" sandbox="allow-scripts"></iframe>
+            </div>
+          </details>
+          <details class="connection-help"><summary>Can’t connect or create an account?</summary>
+            <p>If you don’t see the option to add a server, ask your workspace admin to connect Datavyx and allow saving. If registration fails or the sign-up option is missing, <a href="support.html">contact Datavyx support</a> with the error message and time. Leave out passwords, login codes and private notes.</p>
+          </details>
         </div>
       </section>
 
       <section id="pricing" class="home-section home-pricing" aria-labelledby="pricing-title">
-        <div class="container">
-          <div class="section-heading">
-            <h2 id="pricing-title">Start with Free.</h2>
+        <div class="container free-plan">
+          <div class="home-heading">
+            <span class="kicker">Pricing</span>
+            <h2 id="pricing-title">Datavyx is free.</h2>
+            <p>Save preferences and project notes, retrieve them in new chats and check the original source. Your ChatGPT plan and workspace permissions apply separately.</p>
           </div>
-          <div class="pricing-grid">
-            <article class="pricing-card pricing-card-free">
-              <h3>Free</h3>
-              <p class="plan-price">$0</p>
-              <p class="plan-status plan-status-available">Available now</p>
-              <p class="plan-benefits-label">Included</p>
-              <ul>
-                <li>Personal knowledge space</li>
-                <li>Save and recall across chats</li>
-                <li>View original sources</li>
-              </ul>
-              <a class="button button-primary" href="#connect">Connect Datavyx <span aria-hidden="true">↓</span></a>
-            </article>
-            <article class="pricing-card pricing-card-unavailable">
-              <div class="plan-heading"><h3>Pro</h3><span class="plan-badge">NOT YET AVAILABLE</span></div>
-              <p class="plan-price">$2.90 <span>USD</span></p>
-              <p class="plan-status plan-status-pending">Launch date not confirmed</p>
-              <p class="plan-benefits-label">Planned benefits</p>
-              <ul>
-                <li>Everything in Free</li>
-                <li>Higher personal usage limits</li>
-                <li>Export your knowledge</li>
-              </ul>
-            </article>
-            <article class="pricing-card pricing-card-unavailable">
-              <div class="plan-heading"><h3>Team</h3><span class="plan-badge">NOT YET AVAILABLE</span></div>
-              <p class="plan-price">$5.90 <span>USD</span></p>
-              <p class="plan-status plan-status-pending">Launch date not confirmed</p>
-              <p class="plan-benefits-label">Planned benefits</p>
-              <ul>
-                <li>Everything in Pro</li>
-                <li>Shared team knowledge space</li>
-                <li>Manage members and permissions</li>
-              </ul>
-            </article>
+          <div class="plan-action">
+            <strong>$0</strong>
+            <a class="button button-primary" href="#connect">Get Started Free <span aria-hidden="true">↑</span></a>
           </div>
         </div>
       </section>
@@ -221,15 +366,18 @@
       <section id="questions" class="home-section home-faq" aria-labelledby="faq-title">
         <div class="container faq-layout">
           <div class="home-heading">
-            <h2 id="faq-title">Before you connect.</h2>
-            <p>What gets saved, who can access it, and how to connect today.</p>
+            <h2 id="faq-title">Questions about Datavyx</h2>
+            <p>Getting started, personal memory and privacy.</p>
           </div>
           <div class="faq-list">
-            <details><summary>Is everything in my chat saved automatically?</summary><p>No. Ask your assistant to save the details or excerpts you want to keep. Datavyx receives the information needed for the request, rather than your entire chat history.</p></details>
+            <details><summary>How do I create a Datavyx account?</summary><p>Start with the <a href="#connect">ChatGPT connection guide</a>. Choose Sign up on the Datavyx sign-in page during connection. If you already have an account, use the same login to reach your saved notes.</p></details>
+            <details><summary>Do I need a paid ChatGPT plan?</summary><p>Datavyx is free. ChatGPT controls which plans and workspaces can connect custom tools and save information. Check <a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt">OpenAI’s requirements</a> or ask your workspace admin.</p></details>
+            <details><summary>How do I reuse a format in a new chat?</summary><p>Select Datavyx, add your new material and ask ChatGPT to retrieve the format by name. For example, “Get my Weekly Reports format from Datavyx and apply it to these updates.”</p></details>
+            <details><summary>Do I need to install a skill?</summary><p>No. Once Datavyx is connected, describe your preferred steps in plain language and ask ChatGPT to save them in Datavyx. You can <a href="#capabilities">copy an example</a> and edit it before sending.</p></details>
+            <details><summary>Is everything in my chat saved automatically?</summary><p>No. Ask your assistant to save only what you want to keep. Datavyx receives the information sent for each request and has no automatic access to your complete chat history.</p></details>
             <details><summary>Can I see the original wording?</summary><p>Yes, when the original excerpt was saved. Ask your assistant to show the source alongside the retrieved detail.</p></details>
             <details><summary>What happens if records disagree?</summary><p>Conflicting statements keep their sources. Exact totals exclude relevant values with unresolved conflicts.</p></details>
-            <details><summary>How do I connect Datavyx?</summary><p><a href="#connect">Use the connection guide above</a> to add the MCP server in a supported ChatGPT web workspace and authorize access. The shared public plugin is being prepared.</p></details>
-            <details><summary>Can I manage my notes directly in Datavyx?</summary><p>A standalone interface is part of the product direction. Today, use a connected ChatGPT workspace to record, query, and update your notes.</p></details>
+            <details><summary>Where do I manage my notes?</summary><p>In ChatGPT, select Datavyx and ask to look up, change or restore a specific note. Use its name or a few words from the original to identify it.</p></details>
             <details><summary>Can other users see my records?</summary><p>Connecting to the same server does not grant access to your personal workspace. Requests are checked against your identity, permissions, and workspace membership.</p></details>
             <details><summary>What happens when I correct or delete a record?</summary><p>Explicit corrections preserve the previous value and source. Ordinary deletion removes a record from normal results and is recoverable with the required permissions.</p></details>
           </div>
@@ -242,9 +390,9 @@
         <div class="home-footer-main">
           <div>
             <a class="brand brand-footer" href="#top" aria-label="Datavyx home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 29 27h-6.1l-2.4-4.8H11.5L9.1 27H3L16 3Zm0 9.1-2.5 5.2h5L16 12.1Z" /></svg></span><span>Datavyx</span></a>
-            <p>Your personal knowledge base, built for AI agents.</p>
+            <p>Your way of working, across chats.</p>
           </div>
-          <a class="home-footer-connect" href="#connect">Connect Datavyx <span aria-hidden="true">↑</span></a>
+          <a class="home-footer-connect" href="#connect">Get Started Free <span aria-hidden="true">↑</span></a>
         </div>
         <div class="footer-bottom">
           <span>© <span id="current-year">2026</span> Datavyx, LLC.</span>

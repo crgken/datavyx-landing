@@ -2,9 +2,15 @@
 
 This is a dependency-free static website for Datavyx. It is separate from the product application and can be deployed independently.
 
+## Homepage and connection flow — 2026-12-13
+
+Six everyday use cases include an example and reusable text that visitors can copy, adapt and send to ChatGPT with Datavyx selected. The website does not write records or install skills. The personal workspace stores the instructions through the existing record and retrieval tools. The interactive walkthrough uses fictional data. Only the free Datavyx offering is displayed.
+
+Get Started Free opens the connection guide. ChatGPT handles plugin selection or configuration. Account creation and login happen during authorization. Test a fresh registration, authorization, first save and recall in a different chat before public rollout. A working existing account cannot establish new client registration capacity.
+
 ## Support and policy update — 2026-11-26
 
-`support.html`, `terms.html` and `privacy.html` identify Datavyx, LLC and support@datavyx.com, describe account closure and retention, and remain readable without JavaScript. The homepage adds these footer links and clearly says the shared public plugin is being prepared; it does not claim a published listing. Existing animations, Clarity consent and the separate homepage Ads Pixel are preserved.
+`support.html`, `terms.html` and `privacy.html` identify Datavyx, LLC and support@datavyx.com, describe account closure and retention, and remain readable without JavaScript. The homepage links to these pages and retains Clarity consent and the separate Ads Pixel.
 
 The confirmed operational limits are account-lifetime knowledge/history and recoverable deletion; identity-verified account closure with active personal-data processing within 30 days; backups on a 30-day cycle (ordinarily at most 60 days from verified closure through backup expiration); technical/security logs up to 30 days; and necessary support case records for 12 calendar months after closure. Publish these pages only after the backend retention rollout and actual host checks. A draft effective date is not evidence that rollout is complete.
 
@@ -14,7 +20,7 @@ Local checks cover 1440px, 390px and 320px policy layouts without horizontal ove
 
 Datavyx is a knowledge management MCP service used through an authorized AI assistant connection. The production MCP endpoint is <https://kb.datavyx.com/mcp>. The former Flutter web application has been retired; its root URL is a migration notice, not a sign-in or product launch screen.
 
-The website preserves the Datavyx brand and English visual identity. It covers source-backed recording and retrieval, exact statistics, corrections with history, recoverable deletion/restoration, personal workspaces, and connection guidance. The hero conversation is explicitly illustrative and never calls the knowledge API.
+The homepage covers personal memory, sources, corrections with history, recoverable deletion, retrieval, and connection guidance alongside examples of reusing personal instructions. The examples never call the knowledge API.
 
 ## Published claims and access status
 
@@ -27,7 +33,7 @@ Update access wording only after actual acceptance and production rollout. After
 
 ## Browser interactions
 
-The hero uses the user-supplied save/retrieve animation, adapted in `hero-animation.js` with scoped styles and English copy. Saving uses a single document at its original speed. “Saved across chats” stays beneath the folder through the new chat and retrieval. On retrieval, the document, pie chart, number, line chart and calendar with a clock fly from the folder one at a time and stay in a row at the bottom of the chat. The answer appears after the fifth icon lands. The demo loops in about 16 seconds and uses sample content without accessing knowledge records. Reduced-motion preferences and disabled JavaScript show the static answer, all five icons and the saved-across-chats hint.
+Each use case uses an independent native disclosure so visitors can compare examples. The Meeting Notes walkthrough uses three local scenes showing a chosen task, a preference and a new task. Without JavaScript the scenes appear in reading order. Motion is limited to a short entrance when reduced motion is off. The older hero animation is no longer loaded.
 
 Privacy information is available from the secondary footer **Privacy** link at `privacy.html`. The page preserves the four approved knowledge/privacy statements and website analytics disclosures. It uses the shared consent controls for Clarity; the OpenAI Ads Pixel remains on the homepage only. The old `#personal-space` and `#privacy-notice` homepage anchors now lead to the footer entry. The privacy page and its home links remain readable without JavaScript.
 

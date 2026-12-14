@@ -22,7 +22,7 @@
 
   const trackHomeSections = () => {
     if (!document.body.classList.contains('homepage')) return;
-    const sectionIds = ['top', 'how-it-works', 'capabilities', 'connect', 'pricing', 'questions'];
+    const sectionIds = ['top', 'capabilities', 'how-it-works', 'examples', 'memory', 'connect', 'pricing', 'questions'];
     const sections = sectionIds.map((id) => ({
       id: id === 'top' ? 'hero' : id.replaceAll('-', '_'),
       element: document.querySelector(`main > section#${id}`),
@@ -169,7 +169,7 @@
     let name;
     if (target.id === 'copy-mcp') name = 'copy_mcp_clicked';
     else if (target.matches('a[href="#connect"]')) name = 'connection_guide_clicked';
-    else if (target.matches('.cta-action a[href^="mailto:"]')) name = 'connection_help_clicked';
+    else if (target.matches('.home-connect a[href="support.html"], .cta-action a[href^="mailto:"]')) name = 'connection_help_clicked';
     if (name) recordEvent(name);
   });
 
