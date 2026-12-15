@@ -31,8 +31,7 @@ button, a { touch-action: manipulation; }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: #fff; font: 700 20px/1 var(--display); letter-spacing: -.04em; }
 .brand-copy { display: flex; flex-direction: column; gap: 3px; }
 .brand-copy small { color: #8da8ac; font: 600 8px/1 var(--body); letter-spacing: .12em; text-transform: uppercase; }
-.brand-mark { display: grid; place-items: center; width: 29px; height: 29px; color: var(--navy); background: var(--cyan); border-radius: 7px; }
-.brand-mark svg { width: 20px; height: 20px; fill: currentColor; }
+.brand-mark { display: block; width: 29px; height: 29px; flex: none; border-radius: 7px; }
 .site-nav { display: flex; align-items: center; gap: 31px; font-size: 13px; font-weight: 600; letter-spacing: .01em; }
 .site-nav > a:not(.nav-cta) { color: #a8b7c2; transition: color 180ms ease; }
 .site-nav > a:not(.nav-cta):hover { color: #fff; }
